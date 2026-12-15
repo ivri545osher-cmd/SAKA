@@ -1,0 +1,6 @@
+{
+  "name": "SAKA — Smart Healthy Grocery & Fridge Planner",
+  "description": "AI-powered healthy grocery finder and smart fridge meal planner for Israel in Hebrew and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
